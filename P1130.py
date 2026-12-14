@@ -11,7 +11,7 @@ print("+自由提問, 打q, 就離開        +")
 print("+             健行資工吳匡時  +")
 print("+-----------------------------+")
 while True:
-   I = input("阿匡哥1說: ")
+   I = input("阿匡哥說: ")
    if I == 'q': break
    stream = client.models.generate_content_stream(
        model="gemini-3.5-flash",
